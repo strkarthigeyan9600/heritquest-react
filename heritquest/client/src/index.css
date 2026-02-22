@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+.leaflet-container { height: 500px; width: 100%; }
+
+/* UI polish */
+body { background-image: radial-gradient(rgba(0,0,0,0.015) 1px, transparent 1px); background-size: 40px 40px; }
+.hero { background: linear-gradient(90deg,#fffaf0,#f1f5f9); border-radius: 18px; padding: 48px; box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+.card { background: white; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+.btn-primary { background: linear-gradient(90deg,#d97706,#f59e0b); color: white; padding: .6rem 1rem; border-radius: 999px; }
+.muted { color: #6b7280 }
+
